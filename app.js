@@ -1,4 +1,3 @@
-
 function check(answer) {
   const result = document.getElementById("result");
 
